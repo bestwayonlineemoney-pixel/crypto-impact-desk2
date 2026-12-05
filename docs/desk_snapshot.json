@@ -1,0 +1,42 @@
+{
+  "generated_at_utc": "2026-12-05T19:06:30.457040+00:00",
+  "btc_regime": {
+    "uncertainty_score": 50,
+    "regime_label": "SYNCING",
+    "regime_note": "Loading BTC regime...",
+    "entropy": 0.85,
+    "gk_vol_pct": 0.0,
+    "kalman_z": 0.0
+  },
+  "derivatives": {
+    "funding_rate_pct": 0.005,
+    "funding_apr_pct": 5.48,
+    "funding_z": 0.0,
+    "mark_price": 0.0,
+    "basis_bps": 0.0,
+    "open_interest_usd": 0.0,
+    "oi_chg_24h_pct": 0.0,
+    "mark_iv_pct": 0.0,
+    "funding_series": [],
+    "oi_series": [],
+    "positioning": {
+      "quadrant": "NEUTRAL POSITIONING",
+      "note": "Syncing...",
+      "funding_z": 0.0,
+      "oi_chg_24h_pct": 0.0
+    }
+  },
+  "onchain": {
+    "block_height": 0,
+    "fast_fee_sat_vb": 0,
+    "half_hour_fee": 0,
+    "hour_fee": 0,
+    "mempool_tx_count": 0,
+    "mempool_vsize_mb": 0.0,
+    "whale_txs": []
+  },
+  "watchlist": {},
+  "candles_1h": {},
+  "btc_news": [],
+  "alt_news": []
+}

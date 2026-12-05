@@ -1,0 +1,16 @@
+{
+  "name": "Crypto Impact Desk v2",
+  "short_name": "Impact Desk",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#060914",
+  "theme_color": "#060914",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 128 128'%3E%3Crect width='128' height='128' rx='28' fill='%23060914'/%3E%3Ccircle cx='64' cy='64' r='44' fill='%23eab308' fill-opacity='0.18' stroke='%23eab308' stroke-width='6'/%3E%3Ctext x='64' y='81' font-size='52' text-anchor='middle' fill='%23f8fafc' font-family='monospace' font-weight='bold'%3E₿%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
